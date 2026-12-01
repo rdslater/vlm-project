@@ -34,6 +34,28 @@ Student1 Model qwen3-vl:8b-instruct
 + Write Up
 
 ## Data
-Download data into `data/downloads` directory and unzip
+Download data into `data/download` directory and unzip
 
 Kermany data is VERY large at over 7GB and not all of it is OCT! 
+
+## Project Map
+```text
+vlm/
+├── pyproject.toml #project requirements
+├── README.md # This File!
+└── data/ # Where I am storing the data
+    └── download/
+        ├── CellData/ # Subfolders not listed. Look at the Data for more info
+        └── OCTDL/ #Subfolders not listed. Look at the Data for more info
+└── documents/
+    ├── Plan.md  # My Plan aka what I want to do
+    ├── Updates.md # What I've done so far
+    ├── lessons.md # What I've learned
+    └── ollama.md # Brief Ollama startup instructions
+└── src/
+    ├── vlm/  # I am still figuring out why we do this, has something to do with python packages
+    └── utils/
+        └── heartbeat.py  # tests if ollama is up and running with a picture.  I used that last image from OCTDL
+    └── experiment1/  # this is where I will start. 
+       
+```
