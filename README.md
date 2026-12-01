@@ -53,8 +53,8 @@ vlm/
     ├── lessons.md # What I've learned
     └── ollama.md # Brief Ollama startup instructions
 └── src/
-    ├── vlm/  # I am still figuring out why we do this, has something to do with python packages
-    └── utils/
+    ├── vlm/  # first vlm is the github repo name, this one is for the package name.  Not planning on a package, but you never know 
+    └── utils/ # eventualy something will be here. But not now
 └── experiments/  # this is where I will start.
     └── experiment1/
 └── scripts/ # one off scripts 
