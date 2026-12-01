@@ -55,7 +55,9 @@ vlm/
 └── src/
     ├── vlm/  # I am still figuring out why we do this, has something to do with python packages
     └── utils/
-        └── heartbeat.py  # tests if ollama is up and running with a picture.  I used that last image from OCTDL
-    └── experiment1/  # this is where I will start. 
+└── experiments/  # this is where I will start.
+    └── experiment1/
+└── scripts/ # one off scripts 
+    └── heartbeat.py  # tests if ollama is up and running with a picture.  I used that last image from OCTDL
        
 ```
