@@ -19,7 +19,12 @@ RTX 2070
 Ubuntu 24.04
 VIM
 VS Code
-Python
+
+## Development Software
+Python v3.12.3
+Ollama v0.40.19
+Student1 Model qwen3-vl:8b-instruct
+
 
 ## Phases
 + Get Data and Baseline

@@ -1,7 +1,7 @@
 [project]
 name = "vlm"
-version = "0.1.0"
-description = "Add your description here"
+version = "0.0.1"
+description = "VLM Experiment with Public OCT data"
 readme = "README.md"
 authors = [
     { name = "Robert Slater", email = "rdslater@gmail.com" }
